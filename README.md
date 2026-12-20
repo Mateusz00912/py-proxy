@@ -1,0 +1,43 @@
+# py-proxy
+
+Lekki serwer proxy **HTTP/HTTPS** napisany w czystym Pythonie — bez żadnych zależności,
+tylko biblioteka standardowa. Jeden plik, działa na Windows / Linux / macOS.
+
+## Wymagania
+- Python 3.8+
+
+## Uruchomienie
+```bash
+python proxy.py
+```
+Domyślnie nasłuchuje lokalnie na `127.0.0.1:8899`.
+
+### Opcje
+```bash
+python proxy.py --host 127.0.0.1 --port 8899 --verbose
+```
+| Opcja | Znaczenie |
+|-------|-----------|
+| `--host` | adres nasłuchu. `0.0.0.0` = dostępny z zewnątrz (np. na serwerze VPS) |
+| `--port` | port nasłuchu (domyślnie `8899`) |
+| `-v`, `--verbose` | loguje każde połączenie |
+
+## Test
+```bash
+curl -x http://127.0.0.1:8899 https://ifconfig.me
+```
+Jeśli zobaczysz adres IP w odpowiedzi — proxy działa.
+
+## Użycie w przeglądarce
+Ustaw proxy HTTP na `127.0.0.1` port `8899`. Cały ruch przeglądarki pójdzie przez skrypt.
+
+## Zmiana kraju / adresu IP
+Proxy uruchomione na Twoim komputerze **nie zmienia** Twojego IP — ruch i tak
+wychodzi z tego samego łącza. Aby adres IP faktycznie się zmienił, uruchom ten sam
+skrypt z `--host 0.0.0.0` na serwerze w innym kraju (VPS) i łącz się do jego adresu.
+
+> ⚠️ Przy `--host 0.0.0.0` proxy jest otwarte dla całego internetu. Na publicznym
+> serwerze **zawsze** ogranicz dostęp zaporą tylko do swojego adresu IP.
+
+## Licencja
+MIT
