@@ -6,6 +6,15 @@ tylko biblioteka standardowa. Jeden plik, działa na Windows / Linux / macOS.
 ## Wymagania
 - Python 3.8+
 
+## Pobieranie
+W terminalu (cmd / PowerShell / bash) wpisz po kolei:
+```bash
+git clone https://github.com/Mateusz00912/py-proxy.git
+cd py-proxy
+python proxy.py
+```
+Potrzebujesz zainstalowanego [git](https://git-scm.com/downloads) oraz Pythona 3.8+.
+
 ## Uruchomienie
 ```bash
 python proxy.py
