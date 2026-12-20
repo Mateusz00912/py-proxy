@@ -6,6 +6,14 @@ tylko biblioteka standardowa. Jeden plik, działa na Windows / Linux / macOS.
 ## Wymagania
 - Python 3.8+
 
+## Panel w przeglądarce (najłatwiej)
+Dwuklik w **`start.bat`** (lub `python app.py`). Program sam otworzy przeglądarkę
+z panelem, w którym klikasz kraj — a **test IP i kraju robi się automatycznie**.
+Nie trzeba nic wpisywać.
+
+Aby cały ruch przeglądarki szedł przez wybrane proxy, ustaw w niej proxy HTTP
+`127.0.0.1:8899`. Sam test w panelu działa od razu, bez żadnej konfiguracji.
+
 ## Pobieranie
 W terminalu (cmd / PowerShell / bash) wpisz po kolei:
 ```bash
