@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Bezposrednio",
+    "country": "Twoje IP",
+    "type": "direct",
+    "host": "",
+    "port": 0
+  },
+  {
+    "name": "Codespaces tunel",
+    "country": "NL Holandia",
+    "type": "socks5",
+    "host": "127.0.0.1",
+    "port": 1080
+  },
+  {
+    "name": "Przyklad VPS",
+    "country": "DE Niemcy",
+    "type": "http",
+    "host": "1.2.3.4",
+    "port": 8080
+  }
+]

@@ -21,6 +21,22 @@ python proxy.py
 ```
 Domyślnie nasłuchuje lokalnie na `127.0.0.1:8899`.
 
+## Menu wyboru proxy (By Naonew)
+Zamiast gołego skryptu możesz odpalić interaktywne menu z tabelką proxy:
+```bash
+python menu.py
+```
+Pokaże listę proxy pod numerkami (z krajem). Wpisujesz numer, a cały ruch
+idzie przez wybrane proxy — albo bezpośrednio, jeśli wybierzesz „Bezposrednio".
+
+Listę proxy trzymasz w pliku **`proxies.json`** — dopisujesz własne wpisy:
+```json
+{ "name": "Moj VPS", "country": "DE Niemcy", "type": "http", "host": "1.2.3.4", "port": 8080 }
+```
+Obsługiwane `type`: `direct`, `socks5`, `http`. Dla proxy z logowaniem dodaj
+pola `"user"` i `"pass"`. Po wyborze ustaw w przeglądarce proxy HTTP
+`127.0.0.1:8899`.
+
 ### Opcje
 ```bash
 python proxy.py --host 127.0.0.1 --port 8899 --verbose
